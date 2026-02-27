@@ -1,0 +1,9 @@
+:root {
+  --primary: #00f5ff;
+  --secondary: #8a2be2;
+  --danger: #ff416c;
+  --bg-dark: #0f172a;
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --glass: rgba(255, 255, 255, 0.08);
+  --text-light: #f8fafc;
+}

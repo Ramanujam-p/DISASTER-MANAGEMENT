@@ -1,0 +1,169 @@
+/* ===============================
+   AUTH CONTAINER
+================================= */
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  padding: 20px;
+}
+
+/* ===============================
+   AUTH CARD
+================================= */
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(25px);
+  padding: 45px;
+  border-radius: 25px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 0 40px rgba(138, 43, 226, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 50px rgba(0, 255, 255, 0.6);
+}
+
+.auth-card h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* ===============================
+   LABELS
+================================= */
+
+.auth-card label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  opacity: 0.9;
+}
+
+/* ===============================
+   INPUT FIELDS
+================================= */
+
+.auth-card input {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.auth-card input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.auth-card input:focus {
+  box-shadow: 0 0 12px cyan;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===============================
+   ROLE BUTTONS
+================================= */
+
+.role-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  font-weight: 500;
+  border: none;
+  color: white;
+}
+
+.role-btn:hover {
+  background: linear-gradient(90deg, cyan, purple);
+  color: black;
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px cyan;
+}
+
+.role-btn.active-role {
+  background: linear-gradient(90deg, cyan, purple);
+  color: black;
+  box-shadow: 0 0 20px purple;
+}
+
+/* ===============================
+   ERROR & SUCCESS TEXT
+================================= */
+
+.error-text {
+  color: #ff4d4d;
+  font-size: 13px;
+  margin-top: -5px;
+  margin-bottom: 5px;
+}
+
+.success-text {
+  color: #00ff99;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* ===============================
+   SUBMIT BUTTON
+================================= */
+
+.glow-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, cyan, purple);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.glow-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px cyan;
+}
+
+.glow-btn:active {
+  transform: scale(0.98);
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 500px) {
+  .auth-card {
+    width: 100%;
+    padding: 30px;
+  }
+
+  .role-container {
+    flex-direction: column;
+  }
+}
